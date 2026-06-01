@@ -1,0 +1,4 @@
+api:
+  HF_TOKEN: ""
+  endpoint: "https://api.huggingface.co"
+  PSWD: ""
